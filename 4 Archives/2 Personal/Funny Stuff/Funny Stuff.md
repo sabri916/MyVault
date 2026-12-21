@@ -1,0 +1,3 @@
+- [Football Allah Akbar](https://twitter.com/seterahdeh/status/974275607088345088?s=20)
+- [Swahili ta3loom](https://twitter.com/Mohamme74523959/status/1567546980976545792?s=20&t=hi5FFGYdCZwq0hVKo9qf1w)
+- [When my Quran Teach tries to teach me 3](https://twitter.com/misbahchowdhury/status/1076714243209203713)
