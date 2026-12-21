@@ -1,0 +1,12 @@
+# Obsidian UI state (changes constantly)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+# Obsidian trash
+.trash/
+# macOS / Google Drive clutter
+.DS_Store
+Icon?
+*.tmp
+# Old one-off backup archives
+.claude-backup/

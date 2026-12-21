@@ -1,0 +1,6 @@
+- Solution in two separate platforms for them to combine
+	- PowerBI is one of them
+	- AI interface 
+- Data is Mock
+- They will connect the dashboard and the AI interface
+- 

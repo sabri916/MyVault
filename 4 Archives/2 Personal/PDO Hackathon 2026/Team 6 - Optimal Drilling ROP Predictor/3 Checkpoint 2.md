@@ -1,0 +1,3 @@
+- They have a dashboard
+- There is a distracting blinking animation that we might want to help them with
+- 

@@ -1,0 +1,1 @@
+- Never overwrite existing text. All changes must be additive.

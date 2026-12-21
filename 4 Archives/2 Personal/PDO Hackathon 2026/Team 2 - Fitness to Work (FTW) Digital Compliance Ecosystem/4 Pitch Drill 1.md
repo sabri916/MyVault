@@ -1,0 +1,2 @@
+- Headset preferred
+- Demo isn't not clear 

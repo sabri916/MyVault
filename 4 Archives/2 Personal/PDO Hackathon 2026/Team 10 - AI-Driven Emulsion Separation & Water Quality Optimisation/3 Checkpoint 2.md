@@ -1,0 +1,4 @@
+- The have two dashboard that they need to combine. 
+	- One looks like a normal dashboard
+	- The second has more animations
+- 

@@ -1,0 +1,3 @@
+- They have a good looking dashboard
+- python + JS
+- Configure a page for data sources
